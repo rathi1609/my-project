@@ -1,13 +1,13 @@
-# Booking Data Analysis
+# Credit Card Data Analysis
 
 ## Project Overview
-This project focuses on analyzing booking data using Python to understand booking patterns and customer behavior.
+This project focuses on analyzing credit card data using Python to explore data patterns and generate meaningful insights.
 
 ## Objectives
-- Analyze booking data.
-- Identify booking trends.
-- Understand customer booking patterns.
-- Explore important data insights.
+- Analyze credit card data.
+- Explore customer transaction patterns.
+- Identify trends in the dataset.
+- Generate useful insights.
 
 ## Tools & Technologies
 - Python
@@ -25,13 +25,13 @@ This project focuses on analyzing booking data using Python to understand bookin
 5. Insights Generation
 
 ## Key Learnings
-- Data cleaning using Pandas
-- Exploratory Data Analysis
+- Data preprocessing
+- Data analysis
 - Data visualization
-- Identifying patterns in datasets
+- Exploratory Data Analysis
 
 ## Project File
-`Booking.ipynb`
+`Credit Card.ipynb`
 
 ## Conclusion
-This project demonstrates how Python can be used to analyze booking data and discover meaningful patterns.
+This project demonstrates how Python can be used to analyze credit card data and discover useful patterns.
