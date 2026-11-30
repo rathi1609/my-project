@@ -1,13 +1,14 @@
-# News Data Analysis
+# Superstore Data Analysis
 
 ## Project Overview
-This project focuses on analyzing news data using Python to explore news-related patterns and generate useful insights.
+This project focuses on analyzing Superstore data using Python to understand sales, profit, customer behavior, and business performance.
 
 ## Objectives
-- Analyze news data.
-- Explore news categories and trends.
-- Identify patterns in the dataset.
-- Generate meaningful insights.
+- Analyze sales and profit.
+- Identify top-performing products.
+- Understand customer purchasing patterns.
+- Explore regional sales performance.
+- Generate business insights.
 
 ## Tools & Technologies
 - Python
@@ -20,18 +21,18 @@ This project focuses on analyzing news data using Python to explore news-related
 ## Project Workflow
 1. Data Collection
 2. Data Cleaning
-3. Exploratory Data Analysis
+3. Exploratory Data Analysis (EDA)
 4. Data Visualization
 5. Insights Generation
 
 ## Key Learnings
 - Data Cleaning
-- Data Analysis
+- Sales Analysis
 - Data Visualization
 - Exploratory Data Analysis
 
 ## Project File
-`news.ipynb`
+`superstore.ipynb`
 
 ## Conclusion
-This project demonstrates how Python can be used to analyze news data and discover meaningful patterns.
+This project demonstrates how Python can be used to analyze retail data and generate meaningful business insights.
