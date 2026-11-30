@@ -1,37 +1,31 @@
-# Heart Disease Data Analysis
+# Hospital Management Dashboard
 
 ## Project Overview
-This project focuses on analyzing heart disease data using Python to explore health-related data patterns and identify important factors associated with heart disease.
+This project focuses on analyzing hospital data using Power BI to understand hospital operations and patient-related information.
 
 ## Objectives
-- Analyze heart disease data.
-- Explore relationships between different features.
-- Identify important data patterns.
-- Generate meaningful insights.
+- Analyze hospital data.
+- Understand patient statistics.
+- Monitor hospital performance.
+- Identify important operational trends.
+- Visualize key healthcare KPIs.
 
-## Tools & Technologies
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+## Tools Used
+- Power BI
+- Data Analysis
+- Data Visualization
 
-## Project Workflow
-1. Data Collection
-2. Data Cleaning
-3. Exploratory Data Analysis (EDA)
-4. Data Visualization
-5. Insights Generation
+## Key Features
+- Patient data analysis
+- Hospital performance monitoring
+- KPI visualization
+- Interactive dashboard
 
-## Key Learnings
-- Data preprocessing
-- Exploratory Data Analysis
-- Data visualization
-- Feature analysis
+## Dashboard Preview
+Add your dashboard screenshots here.
 
 ## Project File
-`Heart Disease.ipynb`
+`Hospital Management.pbix`
 
 ## Conclusion
-This project demonstrates how Python can be used to analyze heart disease datasets and explore meaningful patterns in the data.
+This project demonstrates how Power BI can help analyze hospital data and present meaningful insights through interactive dashboards.
