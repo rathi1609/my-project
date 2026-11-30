@@ -1,37 +1,31 @@
-# Credit Card Data Analysis
+# Customer Churn Analysis Dashboard
 
 ## Project Overview
-This project focuses on analyzing credit card data using Python to explore data patterns and generate meaningful insights.
+This project focuses on analyzing customer churn data using Power BI to understand customer retention and identify factors that influence customer churn.
 
 ## Objectives
-- Analyze credit card data.
-- Explore customer transaction patterns.
-- Identify trends in the dataset.
-- Generate useful insights.
+- Analyze customer churn.
+- Understand customer retention.
+- Identify churn patterns.
+- Track important business KPIs.
+- Visualize customer behavior.
 
-## Tools & Technologies
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+## Tools Used
+- Power BI
+- Data Analysis
+- Data Visualization
 
-## Project Workflow
-1. Data Collection
-2. Data Cleaning
-3. Exploratory Data Analysis (EDA)
-4. Data Visualization
-5. Insights Generation
+## Key Features
+- Customer churn analysis
+- Retention analysis
+- KPI visualization
+- Interactive dashboard
 
-## Key Learnings
-- Data preprocessing
-- Data analysis
-- Data visualization
-- Exploratory Data Analysis
+## Dashboard Preview
+Add your dashboard screenshots here.
 
 ## Project File
-`Credit Card.ipynb`
+`Customer Churn.pbix`
 
 ## Conclusion
-This project demonstrates how Python can be used to analyze credit card data and discover useful patterns.
+This project demonstrates how Power BI helps businesses understand customer churn and improve customer retention strategies.
