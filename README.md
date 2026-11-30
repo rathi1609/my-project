@@ -1,13 +1,12 @@
-# Matches Data Analysis
+# News Data Analysis
 
 ## Project Overview
-This project focuses on analyzing match data using Python to explore match statistics, performance trends, and patterns in the dataset.
+This project focuses on analyzing news data using Python to explore news-related patterns and generate useful insights.
 
 ## Objectives
-- Analyze match data.
-- Explore team performance.
-- Identify match trends.
-- Compare match statistics.
+- Analyze news data.
+- Explore news categories and trends.
+- Identify patterns in the dataset.
 - Generate meaningful insights.
 
 ## Tools & Technologies
@@ -21,18 +20,18 @@ This project focuses on analyzing match data using Python to explore match stati
 ## Project Workflow
 1. Data Collection
 2. Data Cleaning
-3. Exploratory Data Analysis (EDA)
+3. Exploratory Data Analysis
 4. Data Visualization
 5. Insights Generation
 
 ## Key Learnings
-- Data preprocessing
-- Data analysis using Pandas
-- Data visualization
+- Data Cleaning
+- Data Analysis
+- Data Visualization
 - Exploratory Data Analysis
 
 ## Project File
-`Matches.ipynb`
+`news.ipynb`
 
 ## Conclusion
-This project demonstrates how Python can be used to analyze match data and discover meaningful performance patterns.
+This project demonstrates how Python can be used to analyze news data and discover meaningful patterns.
