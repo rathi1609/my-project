@@ -1,30 +1,37 @@
-# Spotify Features Analysis Dashboard
+# Booking Data Analysis
 
 ## Project Overview
-This project focuses on analyzing Spotify music data to understand song features and discover patterns using Power BI.
+This project focuses on analyzing booking data using Python to understand booking patterns and customer behavior.
 
 ## Objectives
-- Analyze music features.
-- Explore song popularity.
-- Understand music trends.
-- Compare different audio features.
+- Analyze booking data.
+- Identify booking trends.
+- Understand customer booking patterns.
+- Explore important data insights.
 
-## Tools Used
-- Power BI
-- Data Analysis
-- Data Visualization
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
 
-## Key Features
-- Music feature analysis
-- Song popularity analysis
-- Interactive dashboard
+## Project Workflow
+1. Data Collection
+2. Data Cleaning
+3. Exploratory Data Analysis (EDA)
+4. Data Visualization
+5. Insights Generation
+
+## Key Learnings
+- Data cleaning using Pandas
+- Exploratory Data Analysis
 - Data visualization
-
-## Dashboard Preview
-Add your dashboard screenshots here.
+- Identifying patterns in datasets
 
 ## Project File
-`Spotify features.pbix`
+`Booking.ipynb`
 
 ## Conclusion
-This project demonstrates how Power BI can be used to analyze music data and discover useful insights.
+This project demonstrates how Python can be used to analyze booking data and discover meaningful patterns.
