@@ -1,30 +1,43 @@
-# HR Analytics Dashboard
+# IBM Telco Customer Churn Prediction
 
 ## Project Overview
-This project focuses on analyzing Human Resources (HR) data using Power BI to understand employee-related information and support data-driven decision-making.
+This project focuses on predicting customer churn using machine learning techniques. It analyzes customer data to identify customers who are likely to leave the company.
 
 ## Objectives
-- Analyze employee data.
-- Understand employee distribution.
-- Identify HR trends and patterns.
-- Present insights through interactive dashboards.
+- Analyze customer behavior.
+- Identify customers likely to churn.
+- Understand factors affecting customer churn.
+- Build a machine learning classification model.
 
-## Tools Used
-- Power BI
-- Data Analysis
-- Data Visualization
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
 
-## Key Features
-- Employee data analysis
-- HR metrics visualization
-- Interactive dashboard
-- Data-driven insights
+## Project Workflow
+1. Data Collection
+2. Data Cleaning
+3. Exploratory Data Analysis (EDA)
+4. Data Preprocessing
+5. Model Training
+6. Model Evaluation
 
-## Dashboard Preview
-Add your HR dashboard screenshots here.
+## Machine Learning
+Classification models are used to predict whether a customer will leave the service.
+
+## Key Learnings
+- Data preprocessing
+- Exploratory Data Analysis
+- Feature selection
+- Classification
+- Model evaluation
 
 ## Project File
-`HR.pbix`
+`IBM Telco Customer Churn.ipynb`
 
 ## Conclusion
-This project demonstrates how Power BI can be used to analyze HR data and visualize meaningful business insights.
+This project demonstrates how machine learning can help businesses understand customer churn and make data-driven decisions.
