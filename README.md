@@ -1,13 +1,13 @@
-# IBM Telco Customer Churn Prediction
+# IMDb Rating Analysis
 
 ## Project Overview
-This project focuses on predicting customer churn using machine learning techniques. It analyzes customer data to identify customers who are likely to leave the company.
+This project focuses on analyzing IMDb movie ratings using Python to understand movie trends and rating patterns.
 
 ## Objectives
-- Analyze customer behavior.
-- Identify customers likely to churn.
-- Understand factors affecting customer churn.
-- Build a machine learning classification model.
+- Analyze movie ratings.
+- Identify highly rated movies.
+- Explore movie trends.
+- Understand patterns in movie data.
 
 ## Tools & Technologies
 - Python
@@ -15,29 +15,23 @@ This project focuses on predicting customer churn using machine learning techniq
 - NumPy
 - Matplotlib
 - Seaborn
-- Scikit-learn
 - Jupyter Notebook
 
 ## Project Workflow
 1. Data Collection
 2. Data Cleaning
-3. Exploratory Data Analysis (EDA)
-4. Data Preprocessing
-5. Model Training
-6. Model Evaluation
-
-## Machine Learning
-Classification models are used to predict whether a customer will leave the service.
+3. Exploratory Data Analysis
+4. Data Visualization
+5. Insights Generation
 
 ## Key Learnings
-- Data preprocessing
-- Exploratory Data Analysis
-- Feature selection
-- Classification
-- Model evaluation
+- Data analysis using Pandas
+- Data cleaning
+- Data visualization
+- Exploratory Data Analysis (EDA)
 
 ## Project File
-`IBM Telco Customer Churn.ipynb`
+`IMDb Rating.ipynb`
 
 ## Conclusion
-This project demonstrates how machine learning can help businesses understand customer churn and make data-driven decisions.
+This project demonstrates how Python can be used to explore movie ratings and generate meaningful insights from data.
