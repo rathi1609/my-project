@@ -1,31 +1,38 @@
-# Hospital Management Dashboard
+# Matches Data Analysis
 
 ## Project Overview
-This project focuses on analyzing hospital data using Power BI to understand hospital operations and patient-related information.
+This project focuses on analyzing match data using Python to explore match statistics, performance trends, and patterns in the dataset.
 
 ## Objectives
-- Analyze hospital data.
-- Understand patient statistics.
-- Monitor hospital performance.
-- Identify important operational trends.
-- Visualize key healthcare KPIs.
+- Analyze match data.
+- Explore team performance.
+- Identify match trends.
+- Compare match statistics.
+- Generate meaningful insights.
 
-## Tools Used
-- Power BI
-- Data Analysis
-- Data Visualization
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
 
-## Key Features
-- Patient data analysis
-- Hospital performance monitoring
-- KPI visualization
-- Interactive dashboard
+## Project Workflow
+1. Data Collection
+2. Data Cleaning
+3. Exploratory Data Analysis (EDA)
+4. Data Visualization
+5. Insights Generation
 
-## Dashboard Preview
-Add your dashboard screenshots here.
+## Key Learnings
+- Data preprocessing
+- Data analysis using Pandas
+- Data visualization
+- Exploratory Data Analysis
 
 ## Project File
-`Hospital Management.pbix`
+`Matches.ipynb`
 
 ## Conclusion
-This project demonstrates how Power BI can help analyze hospital data and present meaningful insights through interactive dashboards.
+This project demonstrates how Python can be used to analyze match data and discover meaningful performance patterns.
