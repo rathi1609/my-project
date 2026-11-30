@@ -1,14 +1,14 @@
-# Titanic Survival Data Analysis
+# Twitter Sentiment Analysis using Machine Learning
 
 ## Project Overview
-This project focuses on analyzing the Titanic dataset using Python to understand passenger survival patterns and explore different factors that influenced survival.
+This project focuses on analyzing Twitter data and classifying tweets into different sentiment categories using Machine Learning techniques.
 
 ## Objectives
-- Analyze Titanic passenger data.
-- Understand survival rates.
-- Compare survival based on gender.
-- Analyze passenger age and ticket class.
-- Explore relationships between different features.
+- Analyze Twitter data.
+- Identify tweet sentiments.
+- Classify tweets into Positive, Negative, Neutral and Irrelevant categories.
+- Understand sentiment distribution.
+- Predict sentiment for new tweets.
 
 ## Tools & Technologies
 - Python
@@ -16,40 +16,41 @@ This project focuses on analyzing the Titanic dataset using Python to understand
 - NumPy
 - Matplotlib
 - Seaborn
+- Scikit-learn
+- NLTK / Regex
 - Jupyter Notebook
+
+## Machine Learning Techniques
+- Text Cleaning
+- TF-IDF Vectorization
+- Logistic Regression
+- Classification Report
+- Confusion Matrix
 
 ## Project Workflow
 1. Import Libraries
-2. Load the Dataset
-3. Understand the Dataset
-4. Data Cleaning
-5. Exploratory Data Analysis (EDA)
-6. Data Visualization
-7. Generate Insights
+2. Load Training and Validation Datasets
+3. Data Cleaning
+4. Sentiment Distribution Analysis
+5. Text Preprocessing
+6. TF-IDF Vectorization
+7. Model Training
+8. Model Prediction
+9. Model Evaluation
+10. Custom Tweet Prediction
 
-## Visualizations
-- Bar Charts
-- Histograms
-- Pie Charts
-- Heatmap
-- Donut Chart
+## Model Performance
+- Algorithm: Logistic Regression
+- Accuracy: Approximately 80.82%
 
-## Dataset Features
-- PassengerId
-- Survived
-- Pclass
-- Name
-- Sex
-- Age
-- SibSp
-- Parch
-- Ticket
-- Fare
-- Cabin
-- Embarked
+## Sentiment Categories
+- Positive
+- Negative
+- Neutral
+- Irrelevant
 
 ## Project File
-`train.ipynb`
+`twitter_validation.csv1.ipynb`
 
 ## Conclusion
-This project demonstrates how Python and data visualization techniques can be used to explore Titanic passenger data and understand survival patterns.
+This project demonstrates how Machine Learning and Natural Language Processing techniques can be used to analyze Twitter data and predict the sentiment of tweets.
